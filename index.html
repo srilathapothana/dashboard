@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Mini Dashboard</title>
+  <!-- CSS file -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js (no source map warning) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>📊 My First Dashboard</header>
+  <div class="container">
+    <div class="cards">
+      <div class="card">
+        <h3>Total Sales</h3>
+        <p>₹ 1,20,000</p>
+      </div>
+      <div class="card">
+        <h3>Active Users</h3>
+        <p>850</p>
+      </div>
+      <div class="card">
+        <h3>Tasks Completed</h3>
+        <p>95%</p>
+      </div>
+    </div>
+
+    <canvas id="myChart" height="100"></canvas>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Activity</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Date">2025-08-01</td>
+          <td data-label="Activity">New User Signup</td>
+          <td data-label="Status">✅ Success</td>
+        </tr>
+        <tr>
+          <td data-label="Date">2025-08-02</td>
+          <td data-label="Activity">Sale Completed</td>
+          <td data-label="Status">✅ Success</td>
+        </tr>
+        <tr>
+          <td data-label="Date">2025-08-03</td>
+          <td data-label="Activity">Server Downtime</td>
+          <td data-label="Status">⚠ Pending</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
